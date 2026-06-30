@@ -691,7 +691,7 @@
         let lastGeneratedResponse = ""; // Cache to export to WhatsApp
 
         async function callGemini(userQuery, systemPrompt) {
-            const apiKey = ""; // Canvas auto-injects at runtime
+            const apiKey = "AQ.Ab8RN6KvAooQy5zW-VCtZpTBcWR_cwy_S72tNL1mhFsjKfK5CQ"; // Canvas auto-injects at runtime
             const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
             const payload = {
                 contents: [{ parts: [{ text: userQuery }] }],
